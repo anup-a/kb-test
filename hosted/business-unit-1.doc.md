@@ -2,7 +2,7 @@
 title: Payment Services Knowledge Base
 version: 1.8.2
 last_updated: 2026-02-03T10:15:00Z
-base_url: https://kb.company.com/payment-services/
+base_url: https://anup-a.github.io/kb-test/hosted/payment-services/
 parent: knowledge-base.md
 ---
 

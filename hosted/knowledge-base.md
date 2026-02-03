@@ -2,7 +2,7 @@
 title: Enterprise Knowledge Base
 version: 2.3.1
 last_updated: 2026-02-03T10:30:00Z
-base_url: https://kb.company.com/
+base_url: https://anup-a.github.io/kb-test/hosted/
 ---
 
 # Enterprise Knowledge Base

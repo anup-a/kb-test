@@ -2,7 +2,7 @@
 title: User Platform Knowledge Base
 version: 1.5.0
 last_updated: 2026-02-03T10:15:00Z
-base_url: https://kb.company.com/user-platform/
+base_url: https://anup-a.github.io/kb-test/hosted/user-platform/
 parent: knowledge-base.md
 ---
 
